@@ -193,6 +193,9 @@ Data are available as
 
 Published by openwashdata, <https://openwashdata.org>.
 
+The schema.org metadata of the package, in machine readable form, are at
+[metadata.jsonld](https://openwashdata.github.io/worldhdi/metadata.jsonld).
+
 Please cite this package using:
 
 ``` r
