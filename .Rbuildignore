@@ -10,3 +10,4 @@
 ^\.github$
 ^_brand\.yml$
 ^logos$
+^\.zenodo\.json$
